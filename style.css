@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+#div1{
+    display: flex;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: white;
+}
+
+/* Logo */
+#logo{
+    height: 60px;
+    width: 120px;
+}
+
+/* Search Box */
+#search{
+    height: 35px;
+    width: 450px;
+    margin-left: 30px;
+    padding-left: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Search Button */
+#search-button{
+    height: 35px;
+    margin-left: 15px;
+    margin-top: auto;
+    padding: 0 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f84464;
+    color: white;
+    cursor: pointer;
+}
+
+#search-button:hover{
+    background-color: #d63352;
+}
+
+/* Location Dropdown */
+#location:hover{
+    height: 35px;
+    margin-left: auto;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 7px;
+}
+
+/* Navigation Bar */
+nav{
+    background-color: #f5f5f5;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+nav a:hover{
+    color: #f84464;
+}
+
+/* Movie Cards */
+table img{
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+table img:hover{
+    transform: scale(1.05);
+}
+
+footer{
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+}
+
+footer a{
+    color: #f84464;
+    text-decoration: none;
+}
+.slider{
+    width:80%;
+    height:400px;
+    margin: 40px auto;
+    overflow: hidden;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 4px 5px rgba(255, 255, 255, 0.3);
+}
+
+.slides{
+    display: flex;
+
+    height: 100%;  /*Each image takes up 100% of the slider width */
+    transition: all 0.5s ease; /* Smooth transition for sliding effect */
+}
+
+.slides img{
+    width: 100%;
+    flex-shrink: 0; /* Prevent images from shrinking */
+    object-fit: cover; /* Ensure images cover the slider area without distortion */
+}
+.btn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background : rgb(201, 208, 208);
+    border: none;
+    padding: 10px 15px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 50%;
+    box-shadow: 0 4px 5px rgba(255, 255, 255, 0.3);
+}
+.prev{
+    left: 20px;
+
+}
+.next{
+    right: 20px;
+}
